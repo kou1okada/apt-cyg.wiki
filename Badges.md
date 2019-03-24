@@ -1,4 +1,4 @@
-# Shields.io
+# [Shields.io](https://shields.io/)
 ![Maintenance](https://img.shields.io/maintenance/yes/2019.svg)
 [![GitHub last commit (branch: master)](https://img.shields.io/github/last-commit/kou1okada/apt-cyg/master.svg "GitHub last commit (branch: master)")](https://github.com/kou1okada/apt-cyg)
 
@@ -36,9 +36,9 @@
 ![GitHub top language](https://img.shields.io/github/languages/top/kou1okada/apt-cyg.svg "GitHub top language")
 ![GitHub language count](https://img.shields.io/github/languages/count/kou1okada/apt-cyg.svg "GitHub language count")
 
-# Is it maintained?
+# [Is it maintained?](https://isitmaintained.com/)
 [![Average time to resolve an issue](https://isitmaintained.com/badge/resolution/kou1okada/apt-cyg.svg)](https://isitmaintained.com//project/kou1okada/apt-cyg "Average time to resolve an issue")
 [![Percentage of issues still open](http://isitmaintained.com/badge/open/kou1okada/apt-cyg.svg)](http://isitmaintained.com/project/kou1okada/apt-cyg "Percentage of issues still open")
 
 # Misc
-* [Stargazers forks](http://forked.yannick.io/kou1okada/apt-cyg)
+* [Stargazers forks](http://forked.yannick.io/) / [kou1okada / apt-cyg](http://forked.yannick.io/kou1okada/apt-cyg)

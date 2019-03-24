@@ -39,3 +39,6 @@
 # Is it maintained?
 [![Average time to resolve an issue](https://isitmaintained.com/badge/resolution/kou1okada/apt-cyg.svg)](https://isitmaintained.com//project/kou1okada/apt-cyg "Average time to resolve an issue")
 [![Percentage of issues still open](http://isitmaintained.com/badge/open/kou1okada/apt-cyg.svg)](http://isitmaintained.com/project/kou1okada/apt-cyg "Percentage of issues still open")
+
+# Misc
+* [Stargazers forks](http://forked.yannick.io/kou1okada/apt-cyg)

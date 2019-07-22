@@ -41,5 +41,5 @@
 [![Percentage of issues still open](http://isitmaintained.com/badge/open/kou1okada/apt-cyg.svg)](http://isitmaintained.com/project/kou1okada/apt-cyg "Percentage of issues still open")
 
 # Misc
-* [Stargazers forks](http://forked.yannick.io/) / [kou1okada / apt-cyg](http://forked.yannick.io/kou1okada/apt-cyg)
+* <del>[Stargazers forks](http://forked.yannick.io/) / [kou1okada / apt-cyg](http://forked.yannick.io/kou1okada/apt-cyg)</dev>
 * [gitMemory :)](https://www.gitmemory.com/) / [kou1okada / apt-cyg](https://www.gitmemory.com/kou1okada/apt-cyg)

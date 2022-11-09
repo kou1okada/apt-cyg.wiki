@@ -42,4 +42,4 @@
 
 # Misc
 * <del>[Stargazers forks](http://forked.yannick.io/) / [kou1okada / apt-cyg](http://forked.yannick.io/kou1okada/apt-cyg)</dev>
-* [gitMemory :)](https://www.gitmemory.com/) / [kou1okada / apt-cyg](https://www.gitmemory.com/kou1okada/apt-cyg)
+* <del>[gitMemory :)](https://www.gitmemory.com/) / [kou1okada / apt-cyg](https://www.gitmemory.com/kou1okada/apt-cyg)</del>

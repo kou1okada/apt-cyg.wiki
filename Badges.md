@@ -1,5 +1,5 @@
 # [Shields.io](https://shields.io/)
-![Maintenance](https://img.shields.io/maintenance/yes/2020.svg)
+![Maintenance](https://img.shields.io/maintenance/yes/2022.svg)
 [![GitHub last commit (branch: master)](https://img.shields.io/github/last-commit/kou1okada/apt-cyg/master.svg "GitHub last commit (branch: master)")](https://github.com/kou1okada/apt-cyg)
 
 [![GitHub license](https://img.shields.io/github/license/kou1okada/apt-cyg.svg "GitHub license")](https://github.com/kou1okada/apt-cyg/blob/master/LICENSE)

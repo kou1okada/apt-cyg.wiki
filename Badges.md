@@ -39,7 +39,3 @@
 # [Is it maintained?](https://isitmaintained.com/)
 [![Average time to resolve an issue](https://isitmaintained.com/badge/resolution/kou1okada/apt-cyg.svg)](https://isitmaintained.com//project/kou1okada/apt-cyg "Average time to resolve an issue")
 [![Percentage of issues still open](http://isitmaintained.com/badge/open/kou1okada/apt-cyg.svg)](http://isitmaintained.com/project/kou1okada/apt-cyg "Percentage of issues still open")
-
-# Misc
-* <del>[Stargazers forks](http://forked.yannick.io/) / [kou1okada / apt-cyg](http://forked.yannick.io/kou1okada/apt-cyg)</dev>
-* <del>[gitMemory :)](https://www.gitmemory.com/) / [kou1okada / apt-cyg](https://www.gitmemory.com/kou1okada/apt-cyg)</del>
